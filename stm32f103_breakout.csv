@@ -1,0 +1,7 @@
+"Id";"Designator";"Footprint";"Quantity";"Designation";"Supplier and ref";
+1;"C1, C2, C3, C4, C6";"C_0603_1608Metric";5;"100nF";;;
+2;"C5";"CP_Elec_4x5.3";1;"C_Polarized";;;
+3;"R1, R2";"R_0603_1608Metric";2;"10k";;;
+4;"SW1";"SW_SPST_TL3342";1;"RESET";;;
+5;"SW2";"SW_SPST_TL3342";1;"~";;;
+6;"U1";"LQFP-48_7x7mm_P0.5mm";1;"STM32F103C8Tx";;;
